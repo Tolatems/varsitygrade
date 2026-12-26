@@ -1,0 +1,63 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Academic Emerald & Scholar Gold Palette
+val EmeraldPrimary = Color(0xFF0D5C46)
+val EmeraldDeep = Color(0xFF073B2C)
+val EmeraldLight = Color(0xFF1A7A5E)
+val EmeraldContainerLight = Color(0xFFD6ECE3)
+val OnEmeraldContainerLight = Color(0xFF062E22)
+
+val ScholarGold = Color(0xFFC89211)
+val ScholarGoldBright = Color(0xFFE0B33A)
+val ScholarGoldContainerLight = Color(0xFFFAF0D1)
+val OnScholarGoldContainerLight = Color(0xFF3E2B00)
+
+val SlateTealSecondary = Color(0xFF3B665A)
+val SageContainerLight = Color(0xFFE8EFEA)
+val OnSageContainerLight = Color(0xFF142E26)
+
+// Warm Parchment Surfaces (Light)
+val ParchmentBackground = Color(0xFFF8F7F2)
+val ParchmentSurface = Color(0xFFFFFFFF)
+val ParchmentSurfaceVariant = Color(0xFFEDF0EC)
+val ParchmentSurfaceLow = Color(0xFFF3F4EE)
+val ParchmentSurfaceHigh = Color(0xFFE5EAE5)
+val InkOnLight = Color(0xFF141E1A)
+val InkMutedOnLight = Color(0xFF4E5E57)
+val OutlineLight = Color(0xFFC6D1CB)
+val OutlineVariantLight = Color(0xFFDEE5E0)
+
+// Deep Forest Slate Surfaces (Dark)
+val ForestBackgroundDark = Color(0xFF0E1412)
+val ForestSurfaceDark = Color(0xFF151E1B)
+val ForestSurfaceVariantDark = Color(0xFF1F2B27)
+val ForestSurfaceLowDark = Color(0xFF121A17)
+val ForestSurfaceHighDark = Color(0xFF263530)
+val EmeraldPrimaryDark = Color(0xFF6CD3B0)
+val OnEmeraldPrimaryDark = Color(0xFF003828)
+val EmeraldContainerDark = Color(0xFF0F4D3A)
+val OnEmeraldContainerDark = Color(0xFFBDF2DF)
+val ScholarGoldDark = Color(0xFFF0C652)
+val OnScholarGoldDark = Color(0xFF3E2C00)
+val ScholarGoldContainerDark = Color(0xFF4B3806)
+val OnScholarGoldContainerDark = Color(0xFFFBE5A2)
+val InkOnDark = Color(0xFFE7EDE9)
+val InkMutedOnDark = Color(0xFFA6B5AE)
+val OutlineDark = Color(0xFF3A4A43)
+val OutlineVariantDark = Color(0xFF283630)
+
+// Semantic Grade Colors
+val GradeAColor = Color(0xFF0D7A52)
+val GradeAContainer = Color(0xFFD5F2E5)
+val GradeBColor = Color(0xFF1D6B8A)
+val GradeBContainer = Color(0xFFD4EAF3)
+val GradeCColor = Color(0xFFB0780D)
+val GradeCContainer = Color(0xFFFAEDCE)
+val GradeDColor = Color(0xFFBD5B1A)
+val GradeDContainer = Color(0xFFFCE4D4)
+val GradeEColor = Color(0xFF8C4A32)
+val GradeEContainer = Color(0xFFF5DDD5)
+val GradeFColor = Color(0xFFB3261E)
+val GradeFContainer = Color(0xFFF9DEDC)

@@ -1,0 +1,6 @@
+{
+  "name": "VarsityGrade",
+  "description": "Track Nigerian university test scores, calculate 5.0 and 4.0 GPA/CGPA, and save class standings offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

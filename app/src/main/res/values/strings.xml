@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">VarsityGrade</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_standings">Standings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="offline_badge">Offline Local Storage</string>
+    <string name="save_standing_title">Save your name in this standing</string>
+    <string name="save_standing_subtitle">Keep your name and GPA recorded locally for offline class ranking access.</string>
+    <string name="add_course">Add Course</string>
+    <string name="add_test">Add Test Score</string>
+    <string name="add_classmate">Add Classmate</string>
+    <string name="save_my_standing">Save My Standing</string>
+    <string name="update_my_standing">Update My Standing</string>
+    <string name="share_report">Share Academic Summary</string>
+    <string name="edit_profile">Edit Academic Profile</string>
+    <string name="onboarding_title">Welcome to VarsityGrade</string>
+    <string name="onboarding_subtitle">Track test scores, calculate GPA &amp; CGPA, and save your standing across Nigerian universities — completely offline.</string>
+    <string name="get_started">Save &amp; Continue</string>
+    <string name="skip_for_now">Skip for now</string>
+    <string name="empty_courses_title">No courses yet</string>
+    <string name="empty_courses_desc">Add your first subject and test scores to calculate your GPA and CGPA.</string>
+    <string name="empty_standings_title">No standings saved here yet</string>
+    <string name="empty_standings_desc">Save your name and GPA first, then add classmates to track offline class standing.</string>
+    <string name="hero_banner_desc">University academic architecture banner</string>
+    <string name="empty_illustration_desc">Stack of academic textbooks and fountain pen</string>
+</resources>
